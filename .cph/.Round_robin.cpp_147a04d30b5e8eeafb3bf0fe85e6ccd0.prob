@@ -1,0 +1,1 @@
+{"name":"Local: Round_robin","url":"c:\\Users\\USER\\Desktop\\Class Work\\3.1\\Operating System\\Lab\\Round_robin.cpp","tests":[{"id":1757752787178,"input":"4\n0 53\n0 17\n0 68\n0 24\n20","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\USER\\Desktop\\Class Work\\3.1\\Operating System\\Lab\\Round_robin.cpp","group":"local","local":true}
